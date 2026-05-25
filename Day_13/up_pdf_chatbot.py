@@ -16,9 +16,9 @@ from langchain_classic.chains import create_history_aware_retriever, create_retr
 from langchain_classic.chains.combine_documents import create_stuff_documents_chain
 load_dotenv(find_dotenv())
 
-st.set_page_config(page_title="DOCMIND CORE", layout="wide")
-st.title("DOCMIND CORE - Get to know your docs")
-st.caption("Use it when you want to know your doc")
+st.set_page_config(page_title="DocMind Core - PDF RAG", layout="wide")
+st.title("DocMind Core: Enterprise PDF Assistant")
+st.caption("A production-ready RAG application for international client delivery.")
 
 if "chat_history" not in st.session_state:
     st.session_state.chat_history = []
@@ -30,7 +30,7 @@ if "current_file" not in st.session_state:
     st.session_state.current_file = None
 
 with st.sidebar:
-    st.header("Document Control center")
+    st.header("📥 Document Control Center")
     uploaded_file = st.file_uploader(
         "Upload client files", type="pdf", key="uploaded_file13")
     if uploaded_file and st.session_state["vector_store"] is None:
@@ -151,7 +151,7 @@ if user_qeury := st.chat_input("Ask the question from documents"):
                 st.write(response_text)
 
                 # Render sources dynamically using expanders
-                with st.expander("View sourced content"):
+                with st.expander("📚 View Sourced Context"):
                     for idx, src in enumerate(sources):
                         st.markdown(
                             f"Sources {idx + 1} (Page {src['page'] + 1}: *\n_{src['text']}..._"
@@ -166,4 +166,5 @@ if user_qeury := st.chat_input("Ask the question from documents"):
 
     else:
         with st.chat_message("assistant"):
-            st.warning("Please upload the docs")
+            st.warning(
+                "Please upload the PDF in the sidebar to initiliaze the retrieval process")
