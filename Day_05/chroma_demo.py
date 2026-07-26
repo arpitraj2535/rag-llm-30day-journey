@@ -32,7 +32,7 @@ documents = [
     "Human-AI collaboration aims to enhance human productivity rather than replace it."
 ]
 # 1 I will create persistence space and save a permanent folder in my "hard drive" of laptop
-client = chromadb.PersistentClient(path='./Day_5/my_local_vectordb')
+client = chromadb.PersistentClient(path='./Day_05/my_local_vectordb')
 
 # Create a collection(it is a specific cabinant of the file)
 collection = client.get_or_create_collection(name='Tech_AI')

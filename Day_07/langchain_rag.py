@@ -12,7 +12,7 @@ from langchain_community.document_loaders import TextLoader
 load_dotenv(find_dotenv())
 
 # Now It will go the file directory and then read the file
-loader = TextLoader("Day_6/knowledge.txt")
+loader = TextLoader("Day_06/knowledge.txt")
 docs = loader.load()
 
 # Now i will split it into smallar chucks so it will easy to process for AI
@@ -25,7 +25,7 @@ spilts = text_splitters.split_documents(docs)
 vectorstorre = Chroma.from_documents(
     documents=spilts,
     embedding=HuggingFaceEmbeddings(),
-    persist_directory="./Day_7/Langchain_local_vectordb"
+    persist_directory="./Day_07/Langchain_local_vectordb"
 )
 # Now I will retrieve the top 5 most related chunk from vectorstore
 retriver = vectorstorre.as_retriever(search_kwargs={"k": 5})

@@ -7,7 +7,7 @@ from langchain_community.document_loaders import TextLoader
 print("\n" + "="*40 + "\n")
 print("The universal loader is active!!")
 
-textloader = TextLoader("Day_9/sample.txt")
+textloader = TextLoader("Day_09/sample.txt")
 
 textdocument = textloader.load()
 print("TEXT RESULT : ", textdocument)
@@ -24,7 +24,7 @@ print("\n" + "="*40 + "\n")
 print("NOW the pdf file")
 
 
-pdf_loader = PyPDFLoader('Day_9/test.pdf')
+pdf_loader = PyPDFLoader('Day_09/test.pdf')
 pdf_document = pdf_loader.load()
 print(f"PDF File read sucessfully !! Total pages parsed : {len(pdf_document)}")
 
@@ -46,7 +46,7 @@ print("THE WIKI CONTENT :\n", wiki_document[0].page_content[:200])
 print("\n" + "="*40 + "\n")
 print("CSV reader is active")
 
-csvloader = CSVLoader('Day_9/data.csv')
+csvloader = CSVLoader('Day_09/data.csv')
 csv_docs = csvloader.load()
 
 print(f"THE CSV CONTENT\n : {len(csv_docs)}")

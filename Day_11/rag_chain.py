@@ -57,7 +57,7 @@ while True:
         print("\n Citations/source used : ")
         for doc in matched_docs:
             source_file = doc.metadata.get("source", "Unknown Document")
-            # +1 because coverting it intoa human style page no
+            # +1 because coverting it into human style page no
             page_number = doc.metadata.get("page", 0) + 1
             print(f" file : {source_file} | Page number : {page_number}")
 

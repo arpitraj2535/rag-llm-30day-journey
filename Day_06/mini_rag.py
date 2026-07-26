@@ -5,13 +5,13 @@ import chromadb
 
 load_dotenv(find_dotenv())
 
-with open('Day_6/knowledge.txt', 'r') as f:
+with open('Day_06/knowledge.txt', 'r') as f:
     raw_text = f.read()
 
 text = raw_text.split('\n\n')
 
 # Now i will set a persistence space in my laptop
-client = chromadb.PersistentClient('./Day_6/Vectordb_local')
+client = chromadb.PersistentClient('./Day_06/Vectordb_local')
 
 # Now i will create a new collection
 para = client.get_or_create_collection(name="MINI_running_RAG")
