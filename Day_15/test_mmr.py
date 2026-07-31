@@ -60,5 +60,20 @@ while True:
         for i, docs in enumerate(mmr_docs, 1):
             print(f"[{i}] {docs.page_content[:150]}....\n")
 
+        # METHOD C: SIMIALARITY THRESHOLD SCORE
+        print("---Threshold score search...")
+        threshold_searches = vector.as_retriever(
+            search_type='similarity_score_threshold',
+            search_kwargs={
+                "k": 3,
+                "score_threshold": 0.7}
+        )
+        # Now we will retrieve
+        threshold_docs = threshold_searches.invoke(user_query)
+
+        # Now we will print this too
+        for i, docs in enumerate(threshold_docs, 1):
+            print(f"[{i}] {docs.page_content[:150]}.....\n")
+
     except Exception as e:
         print(f"Error...!! The error is {e}")

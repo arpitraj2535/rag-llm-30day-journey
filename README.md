@@ -19,17 +19,13 @@ Every folder is a day. Every day has real code and notes.
 - Streamlit UI for LLM apps
 - Conversational memory in PDF chatbots
 
-## Structure
-Each folder follows this pattern:
-Day_01/ → notes.md + scripts
-Day_02/ → notes.md + scripts
-...and so on till Day_30
+
 
 ## Stack
 Python · LangChain · ChromaDB · Streamlit · LCEL · Groq API
 
 ## Status
-Day 14 of 30 — actively building daily.
+Day 15 of 30 — actively building daily.
 
 ## Note
 .env files are excluded via .gitignore — use .env.example as reference for required keys.   
