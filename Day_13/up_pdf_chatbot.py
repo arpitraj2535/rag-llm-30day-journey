@@ -18,7 +18,7 @@ load_dotenv(find_dotenv())
 
 st.set_page_config(page_title="DocMind Core - PDF RAG", layout="wide")
 st.title("DocMind Core: Enterprise PDF Assistant")
-st.caption("A production-ready RAG application for international client delivery.")
+st.caption("A production-ready RAG application for client delivery.")
 
 if "chat_history" not in st.session_state:
     st.session_state.chat_history = []

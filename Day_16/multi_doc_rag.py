@@ -121,7 +121,7 @@ def main():
     )
 
     # Temmperature is the randomness/creative AI is allowed too. with ) it will focus on fatual and be direct which is perfect for RAG
-    llm = ChatGroq(model="qwen/qwen3.6-27b", temperature=0)
+    llm = ChatGroq(model="qwen/qwen3.8-27b", temperature=0)
 
     # Directory path configuration where the department files is stored
     pdf_dir = "Day_16\\Testing_pdfs"
